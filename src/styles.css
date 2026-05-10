@@ -1,0 +1,35 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --green-soft: #A8D5BA;
+  --green-dark: #7DB8A0;
+  --blue-dark: #2C3E50;
+  --white-off: #F8F7F4;
+  --gray-light: #E8E6E1;
+  --gray-medium: #D1CCBF;
+  --text-dark: #2C3E50;
+  --accent: #A8D5BA;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--white-off);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
